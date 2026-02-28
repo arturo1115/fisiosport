@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fisiosport - Gimnasio y Fisioterapia</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#eaf4ff;
+}
+
+/* CABECERA */
+header{
+    background:#0a4fa3;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#083b7a;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#a8d0ff;
+}
+
+/* SECCIONES */
+section{
+    padding:40px;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    max-width:600px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* BOTÓN */
+button{
+    background:#0a4fa3;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#083b7a;
+}
+
+/* FOOTER */
+footer{
+    background:#0a4fa3;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FISIOSPORT</h1>
+    <p>Gimnasio y fisioterapia profesional</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#fisioterapia">Fisioterapia</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <div class="card">
+        <h2>Bienvenido a Fisiosport</h2>
+        <p>
+        En Fisiosport combinamos entrenamiento deportivo y tratamientos
+        de fisioterapia para mejorar tu salud y rendimiento físico.
+        </p>
+    </div>
+</section>
+
+<section id="servicios">
+    <div class="card">
+        <h2>🏋️ Gimnasio</h2>
+        <p>
+        Zona de musculación, entrenamiento funcional, cardio y
+        asesoramiento personalizado.
+        </p>
+    </div>
+</section>
+
+<section id="fisioterapia">
+    <div class="card">
+        <h2>💆 Masajes y Fisioterapia</h2>
+        <p>
+        Tratamientos realizados por fisioterapeutas profesionales:
+        </p>
+        <ul style="list-style:none;">
+            <li>✔ Masaje deportivo</li>
+            <li>✔ Recuperación de lesiones</li>
+            <li>✔ Terapia manual</li>
+            <li>✔ Prevención de lesiones</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contacto">
+    <div class="card">
+        <h2>📞 Contacto</h2>
+        <p>📍 Dirección: Calle colón 10</p>
+        <p>📱 Teléfono: 632954361</p>
+        <p>📧 Email: fisiosport@gmail.com</p>
+
+        <button onclick="mensaje()">Reservar cita</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Fisiosport - Gimnasio y Fisioterapia</p>
+</footer>
+
+<script>
+function mensaje(){
+    alert("¡Gracias por contactar con Fisiosport! 💙");
+}
+</script>
+
+</body>
+</html>
